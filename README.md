@@ -1,4 +1,4 @@
-## Hi there 👋
+
 <div id="header" align="center">
   <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdm4xd3c5eWU5YXlpZzdzN3VxYXJxOXNqc3B3eGNpb3BydWd0NHczbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/6KirhLJyR7oMcwgJQk/giphy.gif" width="100"/>
 </div>
